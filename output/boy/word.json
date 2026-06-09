@@ -1,0 +1,22 @@
+{
+  "word": "boy",
+  "phones": [
+    "B",
+    "OY1"
+  ],
+  "rules": [],
+  "segments": [
+    {
+      "grapheme": "b",
+      "phoneme": "B",
+      "ipa": "b",
+      "silent": false
+    },
+    {
+      "grapheme": "oy",
+      "phoneme": "OY1",
+      "ipa": "ɔɪ",
+      "silent": false
+    }
+  ]
+}

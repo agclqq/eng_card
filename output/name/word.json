@@ -1,0 +1,35 @@
+{
+  "word": "name",
+  "phones": [
+    "N",
+    "EY1",
+    "M"
+  ],
+  "rules": [],
+  "segments": [
+    {
+      "grapheme": "n",
+      "phoneme": "N",
+      "ipa": "n",
+      "silent": false
+    },
+    {
+      "grapheme": "a",
+      "phoneme": "EY1",
+      "ipa": "eɪ",
+      "silent": false
+    },
+    {
+      "grapheme": "m",
+      "phoneme": "M",
+      "ipa": "m",
+      "silent": false
+    },
+    {
+      "grapheme": "e",
+      "phoneme": "",
+      "ipa": "",
+      "silent": false
+    }
+  ]
+}

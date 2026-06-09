@@ -1,0 +1,35 @@
+{
+  "word": "white",
+  "phones": [
+    "W",
+    "AY1",
+    "T"
+  ],
+  "rules": [],
+  "segments": [
+    {
+      "grapheme": "wh",
+      "phoneme": "W",
+      "ipa": "w",
+      "silent": false
+    },
+    {
+      "grapheme": "i",
+      "phoneme": "AY1",
+      "ipa": "aɪ",
+      "silent": false
+    },
+    {
+      "grapheme": "t",
+      "phoneme": "T",
+      "ipa": "t",
+      "silent": false
+    },
+    {
+      "grapheme": "e",
+      "phoneme": "",
+      "ipa": "",
+      "silent": false
+    }
+  ]
+}

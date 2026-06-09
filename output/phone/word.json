@@ -1,15 +1,35 @@
 {
   "word": "phone",
-  "ipa": "foʊn",
-  "phonics": [
-    "ph",
-    "o",
-    "n",
-    "e"
-  ],
   "phones": [
     "F",
     "OW1",
     "N"
+  ],
+  "rules": [],
+  "segments": [
+    {
+      "grapheme": "ph",
+      "phoneme": "F",
+      "ipa": "f",
+      "silent": false
+    },
+    {
+      "grapheme": "o",
+      "phoneme": "OW1",
+      "ipa": "oʊ",
+      "silent": false
+    },
+    {
+      "grapheme": "n",
+      "phoneme": "N",
+      "ipa": "n",
+      "silent": false
+    },
+    {
+      "grapheme": "e",
+      "phoneme": "",
+      "ipa": "",
+      "silent": false
+    }
   ]
 }

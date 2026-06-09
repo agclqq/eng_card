@@ -1,0 +1,40 @@
+{
+  "word": "drink",
+  "phones": [
+    "D",
+    "R",
+    "IH1",
+    "NG",
+    "K"
+  ],
+  "rules": [],
+  "segments": [
+    {
+      "grapheme": "d",
+      "phoneme": "D",
+      "ipa": "d",
+      "silent": false
+    },
+    {
+      "grapheme": "r",
+      "phoneme": "R",
+      "ipa": "r",
+      "silent": false
+    },
+    {
+      "grapheme": "i",
+      "phoneme": "IH1",
+      "ipa": "ɪ",
+      "silent": false
+    },
+    {
+      "grapheme": "nk",
+      "phoneme": [
+        "NG",
+        "K"
+      ],
+      "ipa": "ŋk",
+      "silent": false
+    }
+  ]
+}

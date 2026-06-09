@@ -1,0 +1,29 @@
+{
+  "word": "moon",
+  "phones": [
+    "M",
+    "UW1",
+    "N"
+  ],
+  "rules": [],
+  "segments": [
+    {
+      "grapheme": "m",
+      "phoneme": "M",
+      "ipa": "m",
+      "silent": false
+    },
+    {
+      "grapheme": "oo",
+      "phoneme": "UW1",
+      "ipa": "uː",
+      "silent": false
+    },
+    {
+      "grapheme": "n",
+      "phoneme": "N",
+      "ipa": "n",
+      "silent": false
+    }
+  ]
+}

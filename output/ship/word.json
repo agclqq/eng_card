@@ -1,0 +1,29 @@
+{
+  "word": "ship",
+  "phones": [
+    "SH",
+    "IH1",
+    "P"
+  ],
+  "rules": [],
+  "segments": [
+    {
+      "grapheme": "sh",
+      "phoneme": "SH",
+      "ipa": "ʃ",
+      "silent": false
+    },
+    {
+      "grapheme": "i",
+      "phoneme": "IH1",
+      "ipa": "ɪ",
+      "silent": false
+    },
+    {
+      "grapheme": "p",
+      "phoneme": "P",
+      "ipa": "p",
+      "silent": false
+    }
+  ]
+}

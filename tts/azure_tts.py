@@ -28,24 +28,20 @@ def synthesize_ipa(
 
     # ===== 1. 判断是否成功 =====
     if result.reason == speechsdk.ResultReason.SynthesizingAudioCompleted:
-        if debug:
-            print(f"[OK] {text}")
         return True
-
     # ===== 2. 处理失败 =====
     elif result.reason == speechsdk.ResultReason.Canceled:
-
-        cancellation = result.cancellation_details
-        print(f"[ERROR] {text}")
-        if cancellation:
-            print(f"Reason: {cancellation.reason}")
-            print(f"ErrorCode: {cancellation.error_code}")
-            print(f"Details: {cancellation.error_details}")
-        else:
-            print(f"Reason: {result.reason}")
+        if debug:
+            cancellation = result.cancellation_details
+            print(f"[ERROR] {text}")
+            if cancellation:
+                print(f"Reason: {cancellation.reason}")
+                print(f"ErrorCode: {cancellation.error_code}")
+                print(f"Details: {cancellation.error_details}")
+            else:
+                print(f"Reason: {result.reason}")
 
         return False
-
     else:
         print(f"[UNKNOWN ERROR] {text}, reason={result.reason}")
         return False

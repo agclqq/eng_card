@@ -1,0 +1,39 @@
+{
+  "word": "wrong",
+  "phones": [
+    "R",
+    "AO1",
+    "NG"
+  ],
+  "rules": [
+    "silent w"
+  ],
+  "segments": [
+    {
+      "grapheme": "w",
+      "phoneme": "",
+      "ipa": "",
+      "silent": true
+    },
+    {
+      "grapheme": "r",
+      "phoneme": "R",
+      "ipa": "r",
+      "silent": false
+    },
+    {
+      "grapheme": "o",
+      "phoneme": "AO1",
+      "ipa": "ɔ",
+      "silent": false
+    },
+    {
+      "grapheme": "ng",
+      "phoneme": [
+        "NG"
+      ],
+      "ipa": "ŋ",
+      "silent": false
+    }
+  ]
+}

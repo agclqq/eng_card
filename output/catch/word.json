@@ -1,0 +1,29 @@
+{
+  "word": "catch",
+  "phones": [
+    "K",
+    "AE1",
+    "CH"
+  ],
+  "rules": [],
+  "segments": [
+    {
+      "grapheme": "c",
+      "phoneme": "K",
+      "ipa": "k",
+      "silent": false
+    },
+    {
+      "grapheme": "a",
+      "phoneme": "AE1",
+      "ipa": "æ",
+      "silent": false
+    },
+    {
+      "grapheme": "tch",
+      "phoneme": "CH",
+      "ipa": "tʃ",
+      "silent": false
+    }
+  ]
+}

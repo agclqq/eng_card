@@ -1,0 +1,37 @@
+{
+  "word": "lamb",
+  "phones": [
+    "L",
+    "AE1",
+    "M"
+  ],
+  "rules": [
+    "silent b"
+  ],
+  "segments": [
+    {
+      "grapheme": "l",
+      "phoneme": "L",
+      "ipa": "l",
+      "silent": false
+    },
+    {
+      "grapheme": "a",
+      "phoneme": "AE1",
+      "ipa": "æ",
+      "silent": false
+    },
+    {
+      "grapheme": "m",
+      "phoneme": "M",
+      "ipa": "m",
+      "silent": false
+    },
+    {
+      "grapheme": "b",
+      "phoneme": "",
+      "ipa": "",
+      "silent": true
+    }
+  ]
+}

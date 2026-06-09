@@ -1,0 +1,29 @@
+{
+  "word": "book",
+  "phones": [
+    "B",
+    "UH1",
+    "K"
+  ],
+  "rules": [],
+  "segments": [
+    {
+      "grapheme": "b",
+      "phoneme": "B",
+      "ipa": "b",
+      "silent": false
+    },
+    {
+      "grapheme": "oo",
+      "phoneme": "UH1",
+      "ipa": "ʊ",
+      "silent": false
+    },
+    {
+      "grapheme": "k",
+      "phoneme": "K",
+      "ipa": "k",
+      "silent": false
+    }
+  ]
+}

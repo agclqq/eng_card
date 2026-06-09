@@ -6,26 +6,31 @@
     "EY1",
     "N"
   ],
+  "rules": [],
   "segments": [
     {
       "grapheme": "t",
       "phoneme": "T",
-      "ipa": "t"
+      "ipa": "t",
+      "silent": false
     },
     {
       "grapheme": "r",
       "phoneme": "R",
-      "ipa": "r"
+      "ipa": "r",
+      "silent": false
     },
     {
       "grapheme": "ai",
       "phoneme": "EY1",
-      "ipa": "eɪ"
+      "ipa": "eɪ",
+      "silent": false
     },
     {
       "grapheme": "n",
       "phoneme": "N",
-      "ipa": "n"
+      "ipa": "n",
+      "silent": false
     }
   ]
 }

@@ -5,21 +5,25 @@
     "IY1",
     "P"
   ],
+  "rules": [],
   "segments": [
     {
       "grapheme": "sh",
       "phoneme": "SH",
-      "ipa": "ʃ"
+      "ipa": "ʃ",
+      "silent": false
     },
     {
       "grapheme": "ee",
       "phoneme": "IY1",
-      "ipa": "iː"
+      "ipa": "iː",
+      "silent": false
     },
     {
       "grapheme": "p",
       "phoneme": "P",
-      "ipa": "p"
+      "ipa": "p",
+      "silent": false
     }
   ]
 }

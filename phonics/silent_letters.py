@@ -1,16 +1,12 @@
-SILENT_ENDING_E = True
-
 SILENT_PATTERNS = {
-
-    "kn": {
-        "silent_index": 0
-    },
-
-    "wr": {
-        "silent_index": 0
-    },
-
-    "mb": {
-        "silent_index": 1
-    }
+    # knife, know
+    "kn": {"silent_index": 0, "rule": "silent_k"},
+    # write, wrong
+    "wr": {"silent_index": 0, "rule": "silent_w"},
+    # lamb, comb
+    "mb": {"silent_index": 1, "rule": "silent_b"},
+    # gnome
+    "gn": {"silent_index": 0, "rule": "silent_g"},
+    # psychology
+    "ps": {"silent_index": 0, "rule": "silent_p"}
 }
