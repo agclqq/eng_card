@@ -1,0 +1,4 @@
+AZURE_SPEECH_KEY = "YOUR_KEY"
+AZURE_SPEECH_REGION = "eastus"
+
+VOICE = "en-US-JennyNeural"

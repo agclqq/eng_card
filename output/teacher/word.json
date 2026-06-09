@@ -1,0 +1,31 @@
+{
+  "word": "teacher",
+  "phones": [
+    "T",
+    "IY1",
+    "CH",
+    "ER0"
+  ],
+  "segments": [
+    {
+      "grapheme": "t",
+      "phoneme": "T",
+      "ipa": "t"
+    },
+    {
+      "grapheme": "ea",
+      "phoneme": "IY1",
+      "ipa": "iː"
+    },
+    {
+      "grapheme": "ch",
+      "phoneme": "CH",
+      "ipa": "tʃ"
+    },
+    {
+      "grapheme": "er",
+      "phoneme": "ER0",
+      "ipa": "ər"
+    }
+  ]
+}

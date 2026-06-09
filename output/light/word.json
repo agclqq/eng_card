@@ -1,0 +1,25 @@
+{
+  "word": "light",
+  "phones": [
+    "L",
+    "AY1",
+    "T"
+  ],
+  "segments": [
+    {
+      "grapheme": "l",
+      "phoneme": "L",
+      "ipa": "l"
+    },
+    {
+      "grapheme": "igh",
+      "phoneme": "AY1",
+      "ipa": "aɪ"
+    },
+    {
+      "grapheme": "t",
+      "phoneme": "T",
+      "ipa": "t"
+    }
+  ]
+}

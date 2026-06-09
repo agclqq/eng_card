@@ -1,0 +1,31 @@
+{
+  "word": "train",
+  "phones": [
+    "T",
+    "R",
+    "EY1",
+    "N"
+  ],
+  "segments": [
+    {
+      "grapheme": "t",
+      "phoneme": "T",
+      "ipa": "t"
+    },
+    {
+      "grapheme": "r",
+      "phoneme": "R",
+      "ipa": "r"
+    },
+    {
+      "grapheme": "ai",
+      "phoneme": "EY1",
+      "ipa": "eɪ"
+    },
+    {
+      "grapheme": "n",
+      "phoneme": "N",
+      "ipa": "n"
+    }
+  ]
+}

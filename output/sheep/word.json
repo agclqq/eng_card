@@ -1,0 +1,25 @@
+{
+  "word": "sheep",
+  "phones": [
+    "SH",
+    "IY1",
+    "P"
+  ],
+  "segments": [
+    {
+      "grapheme": "sh",
+      "phoneme": "SH",
+      "ipa": "ʃ"
+    },
+    {
+      "grapheme": "ee",
+      "phoneme": "IY1",
+      "ipa": "iː"
+    },
+    {
+      "grapheme": "p",
+      "phoneme": "P",
+      "ipa": "p"
+    }
+  ]
+}

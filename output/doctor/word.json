@@ -1,0 +1,37 @@
+{
+  "word": "doctor",
+  "phones": [
+    "D",
+    "AA1",
+    "K",
+    "T",
+    "ER0"
+  ],
+  "segments": [
+    {
+      "grapheme": "d",
+      "phoneme": "D",
+      "ipa": "d"
+    },
+    {
+      "grapheme": "o",
+      "phoneme": "AA1",
+      "ipa": "ɑ"
+    },
+    {
+      "grapheme": "c",
+      "phoneme": "K",
+      "ipa": "k"
+    },
+    {
+      "grapheme": "t",
+      "phoneme": "T",
+      "ipa": "t"
+    },
+    {
+      "grapheme": "or",
+      "phoneme": "ER0",
+      "ipa": "ər"
+    }
+  ]
+}
