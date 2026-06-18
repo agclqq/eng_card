@@ -1,3 +1,5 @@
+# silent_letters.py V5
+# 常见 silent patterns
 SILENT_PATTERNS = {
     # knife, know
     "kn": {"silent_index": 0, "rule": "silent_k"},
